@@ -99,6 +99,12 @@ curl -X POST http://127.0.0.1:8000/predict \
   "decision": "FLAGGED_FOR_REVIEW",
   "amount_diff_pct": 50.0
 }
+
+
+
+### live link
+
+" https://invoice-risk-flagging-m2dvy763ei4va8klikewft.streamlit.app/ "
 ```
 
 ### Why FastAPI over Flask
