@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: invoice-risk-api
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn api:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: INVOICE_API_KEY
+        sync: false
