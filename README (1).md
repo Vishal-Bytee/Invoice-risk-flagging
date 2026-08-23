@@ -102,10 +102,12 @@ curl -X POST http://127.0.0.1:8000/predict \
 
 
 
-### live link
 
-" https://invoice-risk-flagging-m2dvy763ei4va8klikewft.streamlit.app/ "
 ```
 
 ### Why FastAPI over Flask
 FastAPI uses Pydantic for automatic request validation (invalid input is rejected with a clear 422 error before the prediction code even runs) and auto-generates interactive Swagger documentation at `/docs` — both save real development time compared to Flask, where this would need to be built manually.
+
+### live link
+
+" https://invoice-risk-flagging-m2dvy763ei4va8klikewft.streamlit.app/ "
